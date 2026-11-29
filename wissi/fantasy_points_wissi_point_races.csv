@@ -1,31 +1,59 @@
 Datum,Ort,Disziplin,Rang,Fahrer/in,Geschlecht,Fantasy Punkte,Weltcup Punkte,Team
 2026-11-29,Killington,Slalom,1,Rast Camille,W,55,100,Manuel
+2026-11-29,"Copper Mountain, CO",Giant Slalom,1,Braathen Lucas Pinheiro,M,55,100,Sara
 2026-11-29,Killington,Slalom,2,Colturi Lara,W,48,80,Manuel
+2026-11-29,"Copper Mountain, CO",Giant Slalom,2,Brennsteiner Stefan,M,48,80,Daniel
 2026-11-29,Killington,Slalom,3,Shiffrin Mikaela,W,43,60,Céline
+2026-11-29,"Copper Mountain, CO",Giant Slalom,3,Grammel Anton,M,43,60,
 2026-11-29,Killington,Slalom,4,Truppe Katharina,W,38,50,Manuel
+2026-11-29,"Copper Mountain, CO",Giant Slalom,4,Sturm Joshua,M,38,50,Daniel
 2026-11-29,Killington,Slalom,5,Aronsson Elfman Hanna,W,35,45,
 2026-11-29,Killington,Slalom,5,Hector Sara,W,35,45,Sara
+2026-11-29,"Copper Mountain, CO",Giant Slalom,5,Elezi Cannaferina Alban,M,35,45,
+2026-11-29,"Copper Mountain, CO",Giant Slalom,6,Vitale Flavio,M,32,40,
 2026-11-29,Killington,Slalom,7,Aicher Emma,W,29,36,Daniel
+2026-11-29,"Copper Mountain, CO",Giant Slalom,7,Schwarz Marco,M,29,36,Daniel
 2026-11-29,Killington,Slalom,8,Swenn Larsson Anna,W,26,32,Janic
+2026-11-29,"Copper Mountain, CO",Giant Slalom,8,Odermatt Marco,M,26,32,Basil
 2026-11-29,Killington,Slalom,9,Hurt A J,W,24,29,
+2026-11-29,"Copper Mountain, CO",Giant Slalom,9,Schmid Alexander,M,24,29,
+2026-11-29,"Copper Mountain, CO",Giant Slalom,9,Kranjec Zan,M,24,29,
 2026-11-29,Killington,Slalom,10,Lamure Marie,W,22,26,
 2026-11-29,Killington,Slalom,11,Moltzan Paula,W,20,24,Sara
+2026-11-29,"Copper Mountain, CO",Giant Slalom,11,Hansson William,M,20,24,
 2026-11-29,Killington,Slalom,12,Chevrier Marion,W,19,22,Daniel
+2026-11-29,"Copper Mountain, CO",Giant Slalom,12,Aerni Luca,M,19,22,
 2026-11-29,Killington,Slalom,13,Della Mea Lara,W,18,20,Sara
+2026-11-29,"Copper Mountain, CO",Giant Slalom,13,Gratz Fabian,M,18,20,
 2026-11-29,Killington,Slalom,14,Dvornik Neja,W,17,18,
+2026-11-29,"Copper Mountain, CO",Giant Slalom,14,Orecchioni Diego,M,17,18,
 2026-11-29,Killington,Slalom,15,Christen Eliane,W,16,16,
+2026-11-29,"Copper Mountain, CO",Giant Slalom,15,Vinatzer Alex,M,16,16,Basil
 2026-11-29,Killington,Slalom,16,Oehlund Cornelia,W,15,15,
+2026-11-29,"Copper Mountain, CO",Giant Slalom,16,Radamus River,M,15,15,
 2026-11-29,Killington,Slalom,17,Ljutic Zrinka,W,14,14,Basil
+2026-11-29,"Copper Mountain, CO",Giant Slalom,17,Tumler Thomas,M,14,14,
 2026-11-29,Killington,Slalom,18,Hoepli Aline,W,13,13,
+2026-11-29,"Copper Mountain, CO",Giant Slalom,18,Kristoffersen Henrik,M,13,13,Céline
 2026-11-29,Killington,Slalom,19,Hoerhager Lisa,W,12,12,
+2026-11-29,"Copper Mountain, CO",Giant Slalom,19,Solberg Eirik Hystad,M,12,12,Basil
 2026-11-29,Killington,Slalom,20,Smart Amelia,W,11,11,
+2026-11-29,"Copper Mountain, CO",Giant Slalom,20,Haaser Raphael,M,11,11,Céline
 2026-11-29,Killington,Slalom,21,Rossetti Marta,W,10,10,
+2026-11-29,"Copper Mountain, CO",Giant Slalom,21,Haugan Timon,M,10,10,Daniel
 2026-11-29,Killington,Slalom,22,Germane Dzenifera,W,9,9,
+2026-11-29,"Copper Mountain, CO",Giant Slalom,22,Meillard Loic,M,9,9,Gabi
 2026-11-29,Killington,Slalom,23,Hensien Katie,W,8,8,
+2026-11-29,"Copper Mountain, CO",Giant Slalom,23,Stockinger Jonas,M,8,8,
 2026-11-29,Killington,Slalom,24,Gritsch Franziska,W,7,7,
+2026-11-29,"Copper Mountain, CO",Giant Slalom,24,Verdu Joan,M,7,7,
 2026-11-29,Killington,Slalom,25,Falch Natalie,W,6,6,
+2026-11-29,"Copper Mountain, CO",Giant Slalom,25,Zubcic Filip,M,6,6,
 2026-11-29,Killington,Slalom,26,Duerr Lena,W,5,5,Gabi
+2026-11-29,"Copper Mountain, CO",Giant Slalom,26,Della Vite Filippo,M,5,5,
 2026-11-29,Killington,Slalom,27,Pazzaglia Alice,W,4,4,
+2026-11-29,"Copper Mountain, CO",Giant Slalom,27,Parand Loevan,M,4,4,
+2026-11-29,"Copper Mountain, CO",Giant Slalom,28,Franzoni Giovanni,M,3,3,Basil
 2026-11-28,Killington,Giant Slalom,1,Robinson Alice,W,55,100,Janic
 2026-11-28,Killington,Giant Slalom,2,Shiffrin Mikaela,W,48,80,Céline
 2026-11-28,Killington,Giant Slalom,3,Moltzan Paula,W,43,60,Sara
