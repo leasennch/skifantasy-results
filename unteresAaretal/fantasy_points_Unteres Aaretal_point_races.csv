@@ -1,416 +1,416 @@
-Datum,Ort,Disziplin,Rang,Fahrer/in,Geschlecht,Fantasy Punkte,Weltcup Punkte,Team
-2026-12-12,Beaver Creek,Downhill,1,Huetter Cornelia,W,55,100,Simon
-2026-12-12,Val d'Isere,Giant Slalom,1,Braathen Lucas Pinheiro,M,55,100,Lea
-2026-12-12,Beaver Creek,Downhill,2,Ledecka Ester,W,48,80,Lea
-2026-12-12,Val d'Isere,Giant Slalom,2,Meillard Loic,M,48,80,Sarah
-2026-12-12,Beaver Creek,Downhill,3,Goggia Sofia,W,43,60,Pasi
-2026-12-12,Val d'Isere,Giant Slalom,3,Radamus River,M,43,60,Sarah
-2026-12-12,Beaver Creek,Downhill,4,Raedler Ariane,W,38,50,Melissa
-2026-12-12,Val d'Isere,Giant Slalom,4,Brennsteiner Stefan,M,38,50,Lea
-2026-12-12,Beaver Creek,Downhill,5,Pirovano Laura,W,35,45,Lena
-2026-12-12,Val d'Isere,Giant Slalom,5,Haaser Raphael,M,35,45,Pasi
-2026-12-12,Beaver Creek,Downhill,6,Suter Corinne,W,32,40,Sarah
-2026-12-12,Val d'Isere,Giant Slalom,6,Odermatt Marco,M,32,40,Lena
-2026-12-12,Beaver Creek,Downhill,7,Aicher Emma,W,29,36,Maurus
-2026-12-12,Val d'Isere,Giant Slalom,7,Anguenot Leo,M,29,36,
-2026-12-12,Beaver Creek,Downhill,8,Wright Isabella,W,26,32,
-2026-12-12,Val d'Isere,Giant Slalom,8,Maes Sam,M,26,32,Maurus
-2026-12-12,Beaver Creek,Downhill,9,Weidle-Winkelmann Kira,W,24,29,Sarah
-2026-12-12,Val d'Isere,Giant Slalom,9,Schwarz Marco,M,24,29,Lena
-2026-12-12,Beaver Creek,Downhill,10,Wiles Jacqueline,W,22,26,
-2026-12-12,Val d'Isere,Giant Slalom,10,Vinatzer Alex,M,22,26,Maurus
-2026-12-12,Beaver Creek,Downhill,11,Delago Nicol,W,20,24,
-2026-12-12,Val d'Isere,Giant Slalom,11,Mcgrath Atle Lie,M,20,24,Melissa
-2026-12-12,Beaver Creek,Downhill,12,Bassino Marta,W,19,22,Simon
-2026-12-12,Val d'Isere,Giant Slalom,12,Grammel Anton,M,19,22,
-2026-12-12,Beaver Creek,Downhill,13,Lie Kajsa Vickhoff,W,18,20,Lea
-2026-12-12,Val d'Isere,Giant Slalom,13,Hansson William,M,18,20,
-2026-12-12,Beaver Creek,Downhill,14,Monsen Marte,W,17,18,
-2026-12-12,Val d'Isere,Giant Slalom,14,Gratz Fabian,M,17,18,
-2026-12-12,Beaver Creek,Downhill,15,Johnson Breezy,W,16,16,Maurus
-2026-12-12,Val d'Isere,Giant Slalom,15,Vitale Flavio,M,16,16,
-2026-12-12,Beaver Creek,Downhill,16,Macuga Lauren,W,15,15,Melissa
-2026-12-12,Val d'Isere,Giant Slalom,16,Feurstein Lukas,M,15,15,
-2026-12-12,Beaver Creek,Downhill,17,Haaser Ricarda,W,14,14,
-2026-12-12,Val d'Isere,Giant Slalom,17,Parand Loevan,M,14,14,
-2026-12-12,Beaver Creek,Downhill,18,Miradoli Romane,W,13,13,
-2026-12-12,Val d'Isere,Giant Slalom,18,Schmid Alexander,M,13,13,
-2026-12-12,Beaver Creek,Downhill,19,Ortlieb Nina,W,12,12,
-2026-12-12,Val d'Isere,Giant Slalom,19,Stockinger Jonas,M,12,12,
-2026-12-12,Beaver Creek,Downhill,20,Delago Nadia,W,11,11,
-2026-12-12,Val d'Isere,Giant Slalom,20,Favrot Thibaut,M,11,11,
-2026-12-12,Beaver Creek,Downhill,21,Ming-Nufer Priska,W,10,10,
-2026-12-12,Val d'Isere,Giant Slalom,21,Zubcic Filip,M,10,10,
-2026-12-12,Beaver Creek,Downhill,22,Spielberger Carmen,W,9,9,
-2026-12-12,Val d'Isere,Giant Slalom,22,Tumler Thomas,M,9,9,
-2026-12-12,Beaver Creek,Downhill,23,Grob Stefanie,W,8,8,
-2026-12-12,Val d'Isere,Giant Slalom,23,Aerni Luca,M,8,8,
-2026-12-12,Beaver Creek,Downhill,24,Zenere Asja,W,7,7,
-2026-12-12,Val d'Isere,Giant Slalom,24,Kristoffersen Henrik,M,7,7,Simon
-2026-12-12,Beaver Creek,Downhill,25,Suter Jasmina,W,6,6,
-2026-12-12,Val d'Isere,Giant Slalom,25,Carrick-Smith Freddy,M,6,6,
-2026-12-12,Beaver Creek,Downhill,26,Flury Jasmine,W,5,5,
-2026-12-12,Val d'Isere,Giant Slalom,26,Kranjec Zan,M,5,5,
-2026-12-12,Beaver Creek,Downhill,27,Curtoni Elena,W,4,4,
-2026-12-12,Val d'Isere,Giant Slalom,27,Talacci Simon,M,4,4,
-2026-12-12,Beaver Creek,Downhill,28,Schilcher Anna,W,3,3,
-2026-12-12,Val d'Isere,Giant Slalom,28,Sarchett Ryder,M,3,3,
-2026-12-12,Beaver Creek,Downhill,29,Fest Nadine,W,2,2,
-2026-12-12,Val d'Isere,Giant Slalom,29,Elezi Cannaferina Alban,M,2,2,
-2026-12-12,Beaver Creek,Downhill,30,Runggaldier Teresa,W,1,1,
-2026-12-11,Beaver Creek,Downhill,1,Huetter Cornelia,W,55,100,Simon
-2026-12-11,Beaver Creek,Downhill,2,Mollin Allison,W,48,80,
-2026-12-11,Beaver Creek,Downhill,3,Ledecka Ester,W,43,60,Lea
-2026-12-11,Beaver Creek,Downhill,4,Goggia Sofia,W,38,50,Pasi
-2026-12-11,Beaver Creek,Downhill,5,Haaser Ricarda,W,35,45,
-2026-12-11,Beaver Creek,Downhill,6,Pirovano Laura,W,32,40,Lena
-2026-12-11,Beaver Creek,Downhill,7,Wiles Jacqueline,W,29,36,
-2026-12-11,Beaver Creek,Downhill,8,Bassino Marta,W,26,32,Simon
-2026-12-11,Beaver Creek,Downhill,8,Wright Isabella,W,26,32,
-2026-12-11,Beaver Creek,Downhill,10,Weidle-Winkelmann Kira,W,22,26,Sarah
-2026-12-11,Beaver Creek,Downhill,10,Raedler Ariane,W,22,26,Melissa
-2026-12-11,Beaver Creek,Downhill,12,Ortlieb Nina,W,19,22,
-2026-12-11,Beaver Creek,Downhill,13,Suter Corinne,W,18,20,Sarah
-2026-12-11,Beaver Creek,Downhill,14,Macuga Lauren,W,17,18,
-2026-12-11,Beaver Creek,Downhill,15,Miradoli Romane,W,16,16,Melissa
-2026-12-11,Beaver Creek,Downhill,16,Curtoni Elena,W,15,15,
-2026-12-11,Beaver Creek,Downhill,17,Aicher Emma,W,14,14,Maurus
-2026-12-11,Beaver Creek,Downhill,18,Robinson Alice,W,13,13,Melissa
-2026-12-11,Beaver Creek,Downhill,19,Runggaldier Teresa,W,12,12,
-2026-12-11,Beaver Creek,Downhill,20,Lie Kajsa Vickhoff,W,11,11,Lea
-2026-12-11,Beaver Creek,Downhill,20,Delago Nicol,W,11,11,
-2026-12-11,Beaver Creek,Downhill,22,Flury Jasmine,W,9,9,
-2026-12-11,Beaver Creek,Downhill,22,Johnson Breezy,W,9,9,Maurus
-2026-12-11,Beaver Creek,Downhill,24,Grob Stefanie,W,7,7,
-2026-12-11,Beaver Creek,Downhill,25,Monsen Marte,W,6,6,
-2026-12-11,Beaver Creek,Downhill,26,Ming-Nufer Priska,W,5,5,
-2026-12-11,Beaver Creek,Downhill,26,Fest Nadine,W,5,5,
-2026-12-11,Beaver Creek,Downhill,28,Suter Jasmina,W,3,3,
-2026-12-11,Beaver Creek,Downhill,29,Durrer Delia,W,2,2,
-2026-12-11,Beaver Creek,Downhill,30,Grill Lisa,W,1,1,
-2026-12-11,Beaver Creek,Downhill,30,Delago Nadia,W,1,1,
-2026-12-11,Beaver Creek,Downhill,30,Schmitt Janine,W,1,1,
-2026-12-06,Beaver Creek,Giant Slalom,1,Odermatt Marco,M,55,100,Lena
-2026-12-06,Beaver Creek,Giant Slalom,2,Braathen Lucas Pinheiro,M,48,80,Lea
-2026-12-06,Beaver Creek,Giant Slalom,3,Meillard Loic,M,43,60,Sarah
-2026-12-06,Beaver Creek,Giant Slalom,4,Haaser Raphael,M,38,50,Pasi
-2026-12-06,Beaver Creek,Giant Slalom,5,Favrot Thibaut,M,35,45,
-2026-12-06,Beaver Creek,Giant Slalom,6,Grammel Anton,M,32,40,
-2026-12-06,Beaver Creek,Giant Slalom,7,Schwarz Marco,M,29,36,Lena
-2026-12-06,Beaver Creek,Giant Slalom,7,Brennsteiner Stefan,M,29,36,Lea
-2026-12-06,Beaver Creek,Giant Slalom,9,Mcgrath Atle Lie,M,24,29,Melissa
-2026-12-06,Beaver Creek,Giant Slalom,9,Kristoffersen Henrik,M,24,29,Simon
-2026-12-06,Beaver Creek,Giant Slalom,11,Tumler Thomas,M,20,24,
-2026-12-06,Beaver Creek,Giant Slalom,12,Gratz Fabian,M,19,22,
-2026-12-06,Beaver Creek,Giant Slalom,13,Anguenot Leo,M,18,20,
-2026-12-06,Beaver Creek,Giant Slalom,14,Sturm Joshua,M,17,18,Pasi
-2026-12-06,Beaver Creek,Giant Slalom,15,Radamus River,M,16,16,Sarah
-2026-12-06,Beaver Creek,Giant Slalom,16,Feurstein Lukas,M,15,15,
-2026-12-06,Beaver Creek,Giant Slalom,17,Vinatzer Alex,M,14,14,Maurus
-2026-12-06,Beaver Creek,Giant Slalom,18,Palamaras Nickco,M,13,13,
-2026-12-06,Beaver Creek,Giant Slalom,19,Zubcic Filip,M,12,12,
-2026-12-06,Beaver Creek,Giant Slalom,20,Aerni Luca,M,11,11,
-2026-12-06,Beaver Creek,Giant Slalom,21,Schmid Alexander,M,10,10,
-2026-12-06,Beaver Creek,Giant Slalom,22,Stockinger Jonas,M,9,9,
-2026-12-06,Beaver Creek,Giant Slalom,23,Hansson William,M,8,8,
-2026-12-06,Beaver Creek,Giant Slalom,24,Kranjec Zan,M,7,7,
-2026-12-06,Beaver Creek,Giant Slalom,25,Janutin Fadri,M,6,6,
-2026-12-06,Beaver Creek,Giant Slalom,26,Orecchioni Diego,M,5,5,
-2026-12-06,Beaver Creek,Giant Slalom,27,Franzoni Giovanni,M,4,4,Maurus
-2026-12-05,Beaver Creek,Super G,1,Haaser Raphael,M,55,100,Pasi
-2026-12-05,Beaver Creek,Super G,2,Odermatt Marco,M,48,80,Lena
-2026-12-05,Beaver Creek,Super G,3,Kriechmayr Vincent,M,43,60,Melissa
-2026-12-05,Beaver Creek,Super G,4,Schwarz Marco,M,38,50,Lena
-2026-12-05,Beaver Creek,Super G,5,Von Allmen Franjo,M,35,45,Pasi
-2026-12-05,Beaver Creek,Super G,6,Cochran-Siegle Ryan,M,32,40,
-2026-12-05,Beaver Creek,Super G,7,Moeller Fredrik,M,29,36,
-2026-12-05,Beaver Creek,Super G,8,Sarrazin Cyprien,M,26,32,
-2026-12-05,Beaver Creek,Super G,9,Rogentin Stefan,M,24,29,Melissa
-2026-12-05,Beaver Creek,Super G,10,Bosca Guglielmo,M,22,26,
-2026-12-05,Beaver Creek,Super G,11,Sejersted Adrian Smiseth,M,20,24,Lena
-2026-12-05,Beaver Creek,Super G,12,Monney Alexis,M,19,22,Sarah
-2026-12-05,Beaver Creek,Super G,13,Casse Mattia,M,18,20,Lea
-2026-12-05,Beaver Creek,Super G,14,Negomir Kyle,M,17,18,
-2026-12-05,Beaver Creek,Super G,15,Franzoni Giovanni,M,16,16,Maurus
-2026-12-05,Beaver Creek,Super G,16,Allegre Nils,M,15,15,Simon
-2026-12-05,Beaver Creek,Super G,17,Zabystran Jan,M,14,14,
-2026-12-05,Beaver Creek,Super G,18,Crawford James,M,13,13,
-2026-12-05,Beaver Creek,Super G,19,Bailet Matthieu,M,12,12,
-2026-12-05,Beaver Creek,Super G,20,Feurstein Lukas,M,11,11,
-2026-12-05,Beaver Creek,Super G,21,Jocher Simon,M,10,10,
-2026-12-05,Beaver Creek,Super G,22,Babinsky Stefan,M,9,9,
-2026-12-05,Beaver Creek,Super G,23,Paris Dominik,M,8,8,Simon
-2026-12-05,Beaver Creek,Super G,24,Hemetsberger Daniel,M,7,7,
-2026-12-05,Beaver Creek,Super G,25,Arvidsson Erik,M,6,6,
-2026-12-05,Beaver Creek,Super G,26,Lessard Raphael,M,5,5,
-2026-12-05,Beaver Creek,Super G,27,Read Jeffrey,M,4,4,
-2026-12-05,Beaver Creek,Super G,28,Giezendanner Blaise,M,3,3,
-2026-12-05,Beaver Creek,Super G,29,Traninger Manuel,M,2,2,
-2026-12-05,Beaver Creek,Super G,30,Alphand Nils,M,1,1,
-2026-12-04,Beaver Creek,Downhill,1,Odermatt Marco,M,55,100,Lena
-2026-12-04,Beaver Creek,Downhill,2,Schwarz Marco,M,48,80,Lena
-2026-12-04,Beaver Creek,Downhill,3,Rogentin Stefan,M,43,60,Melissa
-2026-12-04,Beaver Creek,Downhill,4,Franzoni Giovanni,M,38,50,Maurus
-2026-12-04,Beaver Creek,Downhill,5,Allegre Nils,M,35,45,Simon
-2026-12-04,Beaver Creek,Downhill,6,Haaser Raphael,M,32,40,Pasi
-2026-12-04,Beaver Creek,Downhill,7,Alexander Cameron,M,29,36,
-2026-12-04,Beaver Creek,Downhill,8,Kriechmayr Vincent,M,26,32,Melissa
-2026-12-04,Beaver Creek,Downhill,9,Giezendanner Blaise,M,24,29,
-2026-12-04,Beaver Creek,Downhill,10,Cochran-Siegle Ryan,M,22,26,
-2026-12-04,Beaver Creek,Downhill,11,Hrobat Miha,M,20,24,
-2026-12-04,Beaver Creek,Downhill,12,Monney Alexis,M,19,22,Sarah
-2026-12-04,Beaver Creek,Downhill,13,Von Allmen Franjo,M,18,20,Pasi
-2026-12-04,Beaver Creek,Downhill,14,Zabystran Jan,M,17,18,
-2026-12-04,Beaver Creek,Downhill,15,Moeller Fredrik,M,16,16,
-2026-12-04,Beaver Creek,Downhill,16,Roesti Lars,M,15,15,
-2026-12-04,Beaver Creek,Downhill,17,Haechler Lenz,M,14,14,
-2026-12-04,Beaver Creek,Downhill,18,Paris Dominik,M,13,13,Simon
-2026-12-04,Beaver Creek,Downhill,19,Sejersted Adrian Smiseth,M,12,12,Lena
-2026-12-04,Beaver Creek,Downhill,20,Seger Brodie,M,11,11,
-2026-12-04,Beaver Creek,Downhill,21,Schieder Florian,M,10,10,Maurus
-2026-12-04,Beaver Creek,Downhill,22,Arvidsson Erik,M,9,9,
-2026-12-04,Beaver Creek,Downhill,23,Vogt Luis,M,8,8,
-2026-12-04,Beaver Creek,Downhill,24,Babinsky Stefan,M,7,7,
-2026-12-04,Beaver Creek,Downhill,25,Casse Mattia,M,6,6,Lea
-2026-12-04,Beaver Creek,Downhill,26,Jocher Simon,M,5,5,
-2026-12-04,Beaver Creek,Downhill,27,Elezi Cannaferina Alban,M,4,4,
-2026-12-04,Beaver Creek,Downhill,27,Manser Sandro,M,4,4,
-2026-12-04,Beaver Creek,Downhill,29,Crawford James,M,2,2,
-2026-12-04,Beaver Creek,Downhill,30,Wieser Vincent,M,1,1,
-2026-11-29,Killington,Slalom,1,Rast Camille,W,55,100,Simon
-2026-11-29,"Copper Mountain, CO",Giant Slalom,1,Braathen Lucas Pinheiro,M,55,100,Lea
-2026-11-29,Killington,Slalom,2,Colturi Lara,W,48,80,Lea
-2026-11-29,"Copper Mountain, CO",Giant Slalom,2,Brennsteiner Stefan,M,48,80,Lea
-2026-11-29,Killington,Slalom,3,Shiffrin Mikaela,W,43,60,Pasi
-2026-11-29,"Copper Mountain, CO",Giant Slalom,3,Grammel Anton,M,43,60,
-2026-11-29,Killington,Slalom,4,Truppe Katharina,W,38,50,Lea
-2026-11-29,"Copper Mountain, CO",Giant Slalom,4,Sturm Joshua,M,38,50,Pasi
-2026-11-29,Killington,Slalom,5,Aronsson Elfman Hanna,W,35,45,
-2026-11-29,Killington,Slalom,5,Hector Sara,W,35,45,Maurus
-2026-11-29,"Copper Mountain, CO",Giant Slalom,5,Elezi Cannaferina Alban,M,35,45,
-2026-11-29,"Copper Mountain, CO",Giant Slalom,6,Vitale Flavio,M,32,40,
-2026-11-29,Killington,Slalom,7,Aicher Emma,W,29,36,Maurus
-2026-11-29,"Copper Mountain, CO",Giant Slalom,7,Schwarz Marco,M,29,36,Lena
-2026-11-29,Killington,Slalom,8,Swenn Larsson Anna,W,26,32,Sarah
-2026-11-29,"Copper Mountain, CO",Giant Slalom,8,Odermatt Marco,M,26,32,Lena
-2026-11-29,Killington,Slalom,9,Hurt A J,W,24,29,
-2026-11-29,"Copper Mountain, CO",Giant Slalom,9,Schmid Alexander,M,24,29,
-2026-11-29,"Copper Mountain, CO",Giant Slalom,9,Kranjec Zan,M,24,29,
-2026-11-29,Killington,Slalom,10,Lamure Marie,W,22,26,
-2026-11-29,Killington,Slalom,11,Moltzan Paula,W,20,24,Sarah
-2026-11-29,"Copper Mountain, CO",Giant Slalom,11,Hansson William,M,20,24,
-2026-11-29,Killington,Slalom,12,Chevrier Marion,W,19,22,
-2026-11-29,"Copper Mountain, CO",Giant Slalom,12,Aerni Luca,M,19,22,
-2026-11-29,Killington,Slalom,13,Della Mea Lara,W,18,20,Pasi
-2026-11-29,"Copper Mountain, CO",Giant Slalom,13,Gratz Fabian,M,18,20,
-2026-11-29,Killington,Slalom,14,Dvornik Neja,W,17,18,
-2026-11-29,"Copper Mountain, CO",Giant Slalom,14,Orecchioni Diego,M,17,18,
-2026-11-29,Killington,Slalom,15,Christen Eliane,W,16,16,
-2026-11-29,"Copper Mountain, CO",Giant Slalom,15,Vinatzer Alex,M,16,16,Maurus
-2026-11-29,Killington,Slalom,16,Oehlund Cornelia,W,15,15,
-2026-11-29,"Copper Mountain, CO",Giant Slalom,16,Radamus River,M,15,15,Sarah
-2026-11-29,Killington,Slalom,17,Ljutic Zrinka,W,14,14,Lena
-2026-11-29,"Copper Mountain, CO",Giant Slalom,17,Tumler Thomas,M,14,14,
-2026-11-29,Killington,Slalom,18,Hoepli Aline,W,13,13,
-2026-11-29,"Copper Mountain, CO",Giant Slalom,18,Kristoffersen Henrik,M,13,13,Simon
-2026-11-29,Killington,Slalom,19,Hoerhager Lisa,W,12,12,
-2026-11-29,"Copper Mountain, CO",Giant Slalom,19,Solberg Eirik Hystad,M,12,12,Pasi
-2026-11-29,Killington,Slalom,20,Smart Amelia,W,11,11,
-2026-11-29,"Copper Mountain, CO",Giant Slalom,20,Haaser Raphael,M,11,11,Pasi
-2026-11-29,Killington,Slalom,21,Rossetti Marta,W,10,10,
-2026-11-29,"Copper Mountain, CO",Giant Slalom,21,Haugan Timon,M,10,10,Lea
-2026-11-29,Killington,Slalom,22,Germane Dzenifera,W,9,9,
-2026-11-29,"Copper Mountain, CO",Giant Slalom,22,Meillard Loic,M,9,9,Sarah
-2026-11-29,Killington,Slalom,23,Hensien Katie,W,8,8,
-2026-11-29,"Copper Mountain, CO",Giant Slalom,23,Stockinger Jonas,M,8,8,
-2026-11-29,Killington,Slalom,24,Gritsch Franziska,W,7,7,
-2026-11-29,"Copper Mountain, CO",Giant Slalom,24,Verdu Joan,M,7,7,
-2026-11-29,Killington,Slalom,25,Falch Natalie,W,6,6,
-2026-11-29,"Copper Mountain, CO",Giant Slalom,25,Zubcic Filip,M,6,6,Maurus
-2026-11-29,Killington,Slalom,26,Duerr Lena,W,5,5,Lena
-2026-11-29,"Copper Mountain, CO",Giant Slalom,26,Della Vite Filippo,M,5,5,
-2026-11-29,Killington,Slalom,27,Pazzaglia Alice,W,4,4,
-2026-11-29,"Copper Mountain, CO",Giant Slalom,27,Parand Loevan,M,4,4,
-2026-11-29,"Copper Mountain, CO",Giant Slalom,28,Franzoni Giovanni,M,3,3,Maurus
-2026-11-28,Killington,Giant Slalom,1,Robinson Alice,W,55,100,Melissa
-2026-11-28,Killington,Giant Slalom,2,Shiffrin Mikaela,W,48,80,Pasi
-2026-11-28,Killington,Giant Slalom,3,Moltzan Paula,W,43,60,Sarah
-2026-11-28,Killington,Giant Slalom,4,Ljutic Zrinka,W,38,50,Lena
-2026-11-28,Killington,Giant Slalom,5,Rast Camille,W,35,45,Simon
-2026-11-28,Killington,Giant Slalom,6,Fritz Jana,W,32,40,
-2026-11-28,Killington,Giant Slalom,7,Hector Sara,W,29,36,Maurus
-2026-11-28,Killington,Giant Slalom,8,Mathiou Sophie,W,26,32,
-2026-11-28,Killington,Giant Slalom,9,Stjernesund Thea Louise,W,24,29,Lena
-2026-11-28,Killington,Giant Slalom,10,Colturi Lara,W,22,26,Lea
-2026-11-28,Killington,Giant Slalom,11,Della Mea Lara,W,20,24,Pasi
-2026-11-28,Killington,Giant Slalom,12,Gasienica-Daniel Maryna,W,19,22,
-2026-11-28,Killington,Giant Slalom,13,Holtmann Mina Fuerst,W,18,20,
-2026-11-28,Killington,Giant Slalom,14,O'Brien Nina,W,17,18,Maurus
-2026-11-28,Killington,Giant Slalom,15,Allenbach Dania,W,16,16,
-2026-11-28,Killington,Giant Slalom,16,Bassino Marta,W,15,15,Simon
-2026-11-28,Killington,Giant Slalom,17,Zenere Asja,W,14,14,
-2026-11-28,Killington,Giant Slalom,18,Gritsch Franziska,W,13,13,
-2026-11-28,Killington,Giant Slalom,19,Aicher Emma,W,12,12,Maurus
-2026-11-28,Killington,Giant Slalom,20,Dvornik Neja,W,11,11,
-2026-11-28,Killington,Giant Slalom,21,Richardson Britt,W,10,10,
-2026-11-28,Killington,Giant Slalom,22,Goggia Sofia,W,9,9,Pasi
-2026-11-28,Killington,Giant Slalom,23,Hurt A J,W,8,8,
-2026-11-28,Killington,Giant Slalom,24,Brunner Stephanie,W,7,7,
-2026-11-28,Killington,Giant Slalom,25,Holdener Wendy,W,6,6,Simon
-2026-11-28,Killington,Giant Slalom,26,Kasper Vanessa,W,5,5,
-2026-11-28,Killington,Giant Slalom,27,Duerr Lena,W,4,4,Lena
-2026-11-28,Killington,Giant Slalom,28,Baruzzi Farriol Francesca,W,3,3,
-2026-11-22,Gurgl,Slalom,1,Haugan Timon,M,55,100,Lea
-2026-11-22,Gurgl,Slalom,2,Solberg Eirik Hystad,M,48,80,Pasi
-2026-11-22,Gurgl,Slalom,3,Nef Tanguy,M,43,60,Melissa
-2026-11-22,Gurgl,Slalom,4,Marchant Armand,M,38,50,
-2026-11-22,Gurgl,Slalom,5,Matt Michael,M,35,45,
-2026-11-22,Gurgl,Slalom,6,Kolega Samuel,M,32,40,
-2026-11-22,Gurgl,Slalom,6,Ax Swartz Fabian,M,32,40,
-2026-11-22,Gurgl,Slalom,8,Taylor Laurie,M,26,32,
-2026-11-22,Gurgl,Slalom,9,Seymour Jett,M,24,29,
-2026-11-22,Gurgl,Slalom,10,Amiez Steven,M,22,26,
-2026-11-22,Gurgl,Slalom,11,Noel Clement,M,20,24,Lena
-2026-11-22,Gurgl,Slalom,12,Sturm Joshua,M,19,22,
-2026-11-22,Gurgl,Slalom,12,Rassat Paco,M,19,22,Sarah
-2026-11-22,Gurgl,Slalom,14,Grahl-Madsen Hans,M,17,18,
-2026-11-22,Gurgl,Slalom,15,Aulnette Auguste,M,16,16,
-2026-11-22,Gurgl,Slalom,16,Yule Daniel,M,15,15,
-2026-11-22,Gurgl,Slalom,17,Azzolin Antoine,M,14,14,
-2026-11-22,Gurgl,Slalom,18,Strasser Linus,M,13,13,
-2026-11-22,Gurgl,Slalom,19,Gstrein Fabio,M,12,12,
-2026-11-22,Gurgl,Slalom,20,Meillard Loic,M,11,11,Sarah
-2026-11-22,Gurgl,Slalom,21,Maes Sam,M,10,10,Pasi
-2026-11-22,Gurgl,Slalom,22,Ritchie Benjamin,M,9,9,
-2026-11-22,Gurgl,Slalom,23,Raschner Dominik,M,8,8,
-2026-11-22,Gurgl,Slalom,24,Kastlunger Tobias,M,7,7,
-2026-11-22,Gurgl,Slalom,25,Pertl Adrian,M,6,6,
-2026-11-21,Gurgl,Slalom,1,Colturi Lara,W,55,100,Lea
-2026-11-21,Gurgl,Slalom,2,Hector Sara,W,48,80,Maurus
-2026-11-21,Gurgl,Slalom,3,Swenn Larsson Anna,W,43,60,Sarah
-2026-11-21,Gurgl,Slalom,4,Hurt A J,W,38,50,
-2026-11-21,Gurgl,Slalom,5,Aronsson Elfman Hanna,W,35,45,
-2026-11-21,Gurgl,Slalom,5,Rast Camille,W,35,45,Simon
-2026-11-21,Gurgl,Slalom,7,Ljutic Zrinka,W,29,36,Lena
-2026-11-21,Gurgl,Slalom,8,Aicher Emma,W,26,32,Maurus
-2026-11-21,Gurgl,Slalom,9,Della Mea Lara,W,24,29,Pasi
-2026-11-21,Gurgl,Slalom,10,Germane Dzenifera,W,22,26,
-2026-11-21,Gurgl,Slalom,11,Chevrier Marion,W,20,24,
-2026-11-21,Gurgl,Slalom,12,Duerr Lena,W,19,22,Lena
-2026-11-21,Gurgl,Slalom,13,Moltzan Paula,W,18,20,Sarah
-2026-11-21,Gurgl,Slalom,14,Mcfarlane Caitlin,W,17,18,
-2026-11-21,Gurgl,Slalom,15,Egloff Selina,W,16,16,
-2026-11-21,Gurgl,Slalom,16,Hensien Katie,W,15,15,
-2026-11-21,Gurgl,Slalom,17,Christen Eliane,W,14,14,
-2026-11-21,Gurgl,Slalom,18,Dvornik Neja,W,13,13,
-2026-11-21,Gurgl,Slalom,19,Hoepli Aline,W,12,12,
-2026-11-21,Gurgl,Slalom,20,Dubovska Martina,W,11,11,
-2026-11-21,Gurgl,Slalom,21,Oehlund Cornelia,W,10,10,
-2026-11-21,Gurgl,Slalom,22,Lingg Charlotte,W,9,9,
-2026-11-21,Gurgl,Slalom,23,Moritz Liv,W,8,8,
-2026-11-21,Gurgl,Slalom,24,Lamure Marie,W,7,7,
-2026-11-15,Levi,Slalom,1,Braathen Lucas Pinheiro,M,55,100,Lea
-2026-11-15,Levi,Slalom,2,Noel Clement,M,48,80,Lena
-2026-11-15,Levi,Slalom,3,Meillard Loic,M,43,60,Sarah
-2026-11-15,Levi,Slalom,4,Ax Swartz Fabian,M,38,50,
-2026-11-15,Levi,Slalom,5,Vinatzer Alex,M,35,45,Maurus
-2026-11-15,Levi,Slalom,6,Rassat Paco,M,32,40,Sarah
-2026-11-15,Levi,Slalom,7,Mcgrath Atle Lie,M,29,36,Melissa
-2026-11-15,Levi,Slalom,8,Hallberg Eduard,M,26,32,Simon
-2026-11-15,Levi,Slalom,9,Kolega Samuel,M,24,29,
-2026-11-15,Levi,Slalom,10,Popov Albert,M,22,26,
-2026-11-15,Levi,Slalom,11,Sandvik Oscar Andreas,M,20,24,
-2026-11-15,Levi,Slalom,12,Nef Tanguy,M,19,22,Melissa
-2026-11-15,Levi,Slalom,13,Strasser Linus,M,18,20,
-2026-11-15,Levi,Slalom,14,Aihara Shiro,M,17,18,
-2026-11-15,Levi,Slalom,15,Major Billy,M,16,16,
-2026-11-15,Levi,Slalom,16,Yule Daniel,M,15,15,
-2026-11-15,Levi,Slalom,17,Wissting Gustav,M,14,14,
-2026-11-15,Levi,Slalom,18,Haugan Timon,M,13,13,Lea
-2026-11-15,Levi,Slalom,19,Kristoffersen Henrik,M,12,12,Simon
-2026-11-15,Levi,Slalom,20,Aulnette Auguste,M,11,11,
-2026-11-15,Levi,Slalom,21,Wallace Liam,M,10,10,
-2026-11-15,Levi,Slalom,22,Strolz Johannes,M,9,9,
-2026-11-14,Levi,Slalom,1,Aicher Emma,W,55,100,Maurus
-2026-11-14,Levi,Slalom,2,Colturi Lara,W,48,80,Lea
-2026-11-14,Levi,Slalom,3,Truppe Katharina,W,43,60,Lea
-2026-11-14,Levi,Slalom,4,Ljutic Zrinka,W,38,50,Lena
-2026-11-14,Levi,Slalom,5,Swenn Larsson Anna,W,35,45,Sarah
-2026-11-14,Levi,Slalom,6,Chevrier Marion,W,32,40,
-2026-11-14,Levi,Slalom,7,Lamure Marie,W,29,36,
-2026-11-14,Levi,Slalom,8,Hoffman Madison,W,26,32,
-2026-11-14,Levi,Slalom,9,Huber Katharina,W,24,29,
-2026-11-14,Levi,Slalom,10,Holdener Wendy,W,22,26,Simon
-2026-11-14,Levi,Slalom,11,Rast Camille,W,20,24,Simon
-2026-11-14,Levi,Slalom,12,Germane Dzenifera,W,19,22,
-2026-11-14,Levi,Slalom,13,Hector Sara,W,18,20,Maurus
-2026-11-14,Levi,Slalom,14,Hoepli Aline,W,17,18,
-2026-11-14,Levi,Slalom,15,Hurt A J,W,16,16,
-2026-11-14,Levi,Slalom,16,Vlhova Petra,W,15,15,Pasi
-2026-11-14,Levi,Slalom,17,Dvornik Neja,W,14,14,
-2026-11-14,Levi,Slalom,18,Duerr Lena,W,13,13,Lena
-2026-11-14,Levi,Slalom,19,Sola Beatrice,W,12,12,
-2026-11-14,Levi,Slalom,20,Della Mea Lara,W,11,11,Pasi
-2026-11-14,Levi,Slalom,21,Lingg Charlotte,W,10,10,
-2026-11-14,Levi,Slalom,22,St-Germain Laurence,W,9,9,
-2026-11-14,Levi,Slalom,23,Rings-Wanner Valentina,W,8,8,
-2026-11-14,Levi,Slalom,24,Peterlini Martina,W,7,7,
-2026-11-14,Levi,Slalom,25,Gritsch Franziska,W,6,6,
-2026-11-14,Levi,Slalom,26,Mcfarlane Caitlin,W,5,5,
-2026-11-14,Levi,Slalom,27,Aronsson Elfman Hanna,W,4,4,
-2026-10-25,Soelden,Giant Slalom,1,Braathen Lucas Pinheiro,M,55,100,Lea
-2026-10-25,Soelden,Giant Slalom,2,Meillard Loic,M,48,80,Sarah
-2026-10-25,Soelden,Giant Slalom,3,Odermatt Marco,M,43,60,Lena
-2026-10-25,Soelden,Giant Slalom,4,Radamus River,M,38,50,Sarah
-2026-10-25,Soelden,Giant Slalom,5,Haaser Raphael,M,35,45,Pasi
-2026-10-25,Soelden,Giant Slalom,6,Gratz Fabian,M,32,40,
-2026-10-25,Soelden,Giant Slalom,7,Vinatzer Alex,M,29,36,Maurus
-2026-10-25,Soelden,Giant Slalom,8,Solberg Eirik Hystad,M,26,32,Pasi
-2026-10-25,Soelden,Giant Slalom,9,Anguenot Leo,M,24,29,
-2026-10-25,Soelden,Giant Slalom,10,Feurstein Patrick,M,22,26,
-2026-10-25,Soelden,Giant Slalom,11,Brennsteiner Stefan,M,20,24,Lea
-2026-10-25,Soelden,Giant Slalom,12,Carrick-Smith Freddy,M,19,22,
-2026-10-25,Soelden,Giant Slalom,13,Favrot Thibaut,M,18,20,
-2026-10-25,Soelden,Giant Slalom,14,Bakkevig Rasmus,M,17,18,
-2026-10-25,Soelden,Giant Slalom,15,Grammel Anton,M,16,16,
-2026-10-25,Soelden,Giant Slalom,16,Hallberg Eduard,M,15,15,Simon
-2026-10-25,Soelden,Giant Slalom,17,Sturm Joshua,M,14,14,
-2026-10-25,Soelden,Giant Slalom,18,Kranjec Zan,M,13,13,
-2026-10-25,Soelden,Giant Slalom,19,Zubcic Filip,M,12,12,Maurus
-2026-10-25,Soelden,Giant Slalom,20,Maes Sam,M,11,11,Pasi
-2026-10-25,Soelden,Giant Slalom,21,Schmid Alexander,M,10,10,
-2026-10-25,Soelden,Giant Slalom,22,Kristoffersen Henrik,M,9,9,Simon
-2026-10-25,Soelden,Giant Slalom,23,Tumler Thomas,M,8,8,
-2026-10-25,Soelden,Giant Slalom,24,Elezi Cannaferina Alban,M,7,7,
-2026-10-25,Soelden,Giant Slalom,25,Haechler Lenz,M,6,6,
-2026-10-25,Soelden,Giant Slalom,26,Grahl-Madsen Hans,M,5,5,
-2026-10-24,Soelden,Giant Slalom,1,Moltzan Paula,W,55,100,Sarah
-2026-10-24,Soelden,Giant Slalom,2,Colturi Lara,W,48,80,Lea
-2026-10-24,Soelden,Giant Slalom,3,Aicher Emma,W,43,60,Maurus
-2026-10-24,Soelden,Giant Slalom,4,Hector Sara,W,38,50,Maurus
-2026-10-24,Soelden,Giant Slalom,5,Zenere Asja,W,35,45,
-2026-10-24,Soelden,Giant Slalom,6,Rast Camille,W,32,40,Simon
-2026-10-24,Soelden,Giant Slalom,7,Shiffrin Mikaela,W,29,36,Pasi
-2026-10-24,Soelden,Giant Slalom,8,Robinson Alice,W,26,32,Melissa
-2026-10-24,Soelden,Giant Slalom,9,Gritsch Franziska,W,24,29,
-2026-10-24,Soelden,Giant Slalom,9,Gasienica-Daniel Maryna,W,24,29,
-2026-10-24,Soelden,Giant Slalom,11,Ljutic Zrinka,W,20,24,Lena
-2026-10-24,Soelden,Giant Slalom,12,Alphand Estelle,W,19,22,
-2026-10-24,Soelden,Giant Slalom,13,Hurt A J,W,18,20,
-2026-10-24,Soelden,Giant Slalom,14,Bocock Elisabeth,W,17,18,
-2026-10-24,Soelden,Giant Slalom,15,Loevblom Hilma,W,16,16,
-2026-10-24,Soelden,Giant Slalom,16,O'Brien Nina,W,15,15,Maurus
-2026-10-24,Soelden,Giant Slalom,16,Holtmann Mina Fuerst,W,15,15,
-2026-10-24,Soelden,Giant Slalom,18,Della Mea Lara,W,13,13,Pasi
-2026-10-24,Soelden,Giant Slalom,19,Aronsson Elfman Hanna,W,12,12,
-2026-10-24,Soelden,Giant Slalom,20,Holdener Wendy,W,11,11,Simon
-2026-10-24,Soelden,Giant Slalom,20,Stjernesund Thea Louise,W,11,11,Lena
-2026-10-24,Soelden,Giant Slalom,22,Duerr Lena,W,9,9,Lena
-2026-10-24,Soelden,Giant Slalom,23,Vlhova Petra,W,8,8,
-2026-10-24,Soelden,Giant Slalom,24,Wild Simone,W,7,7,
-2026-10-24,Soelden,Giant Slalom,25,Grob Stefanie,W,6,6,
-2026-10-24,Soelden,Giant Slalom,26,Weidle-Winkelmann Kira,W,5,5,Sarah
-2026-10-24,Soelden,Giant Slalom,27,Richardson Britt,W,4,4,
-2026-10-24,Soelden,Giant Slalom,28,Kasper Vanessa,W,3,3,
-2026-10-24,Soelden,Giant Slalom,29,Pazzaglia Alice,W,2,2,
-2026-10-24,Soelden,Giant Slalom,30,Dvornik Neja,W,1,1,
+Datum,Ort,Disziplin,Rang,Fahrer/in,Geschlecht,Fantasy Punkte,Weltcup Punkte,Team,fis_code,race_codex
+2026-12-12,Beaver Creek,Downhill,1,Huetter Cornelia,W,55,100,Simon,56128,5011
+2026-12-12,Val d'Isere,Giant Slalom,1,Braathen Lucas Pinheiro,M,55,100,Lea,422729,12
+2026-12-12,Beaver Creek,Downhill,2,Ledecka Ester,W,48,80,Lea,155763,5011
+2026-12-12,Val d'Isere,Giant Slalom,2,Meillard Loic,M,48,80,Sarah,512182,12
+2026-12-12,Beaver Creek,Downhill,3,Goggia Sofia,W,43,60,Pasi,298323,5011
+2026-12-12,Val d'Isere,Giant Slalom,3,Radamus River,M,43,60,Sarah,6532084,12
+2026-12-12,Beaver Creek,Downhill,4,Raedler Ariane,W,38,50,Melissa,56256,5011
+2026-12-12,Val d'Isere,Giant Slalom,4,Brennsteiner Stefan,M,38,50,Lea,54027,12
+2026-12-12,Beaver Creek,Downhill,5,Pirovano Laura,W,35,45,Lena,299624,5011
+2026-12-12,Val d'Isere,Giant Slalom,5,Haaser Raphael,M,35,45,Pasi,54445,12
+2026-12-12,Beaver Creek,Downhill,6,Suter Corinne,W,32,40,Sarah,516319,5011
+2026-12-12,Val d'Isere,Giant Slalom,6,Odermatt Marco,M,32,40,Lena,512269,12
+2026-12-12,Beaver Creek,Downhill,7,Aicher Emma,W,29,36,Maurus,507168,5011
+2026-12-12,Val d'Isere,Giant Slalom,7,Anguenot Leo,M,29,36,,6190628,12
+2026-12-12,Beaver Creek,Downhill,8,Wright Isabella,W,26,32,,6535791,5011
+2026-12-12,Val d'Isere,Giant Slalom,8,Maes Sam,M,26,32,Maurus,60261,12
+2026-12-12,Beaver Creek,Downhill,9,Weidle-Winkelmann Kira,W,24,29,Sarah,206668,5011
+2026-12-12,Val d'Isere,Giant Slalom,9,Schwarz Marco,M,24,29,Lena,54320,12
+2026-12-12,Beaver Creek,Downhill,10,Wiles Jacqueline,W,22,26,,539536,5011
+2026-12-12,Val d'Isere,Giant Slalom,10,Vinatzer Alex,M,22,26,Maurus,6293171,12
+2026-12-12,Beaver Creek,Downhill,11,Delago Nicol,W,20,24,,299466,5011
+2026-12-12,Val d'Isere,Giant Slalom,11,Mcgrath Atle Lie,M,20,24,Melissa,422732,12
+2026-12-12,Beaver Creek,Downhill,12,Bassino Marta,W,19,22,Simon,299276,5011
+2026-12-12,Val d'Isere,Giant Slalom,12,Grammel Anton,M,19,22,,202883,12
+2026-12-12,Beaver Creek,Downhill,13,Lie Kajsa Vickhoff,W,18,20,Lea,426257,5011
+2026-12-12,Val d'Isere,Giant Slalom,13,Hansson William,M,18,20,,502433,12
+2026-12-12,Beaver Creek,Downhill,14,Monsen Marte,W,17,18,,426324,5011
+2026-12-12,Val d'Isere,Giant Slalom,14,Gratz Fabian,M,17,18,,202829,12
+2026-12-12,Beaver Creek,Downhill,15,Johnson Breezy,W,16,16,Maurus,6535455,5011
+2026-12-12,Val d'Isere,Giant Slalom,15,Vitale Flavio,M,16,16,,6191539,12
+2026-12-12,Beaver Creek,Downhill,16,Macuga Lauren,W,15,15,Melissa,6536821,5011
+2026-12-12,Val d'Isere,Giant Slalom,16,Feurstein Lukas,M,15,15,,54628,12
+2026-12-12,Beaver Creek,Downhill,17,Haaser Ricarda,W,14,14,,56174,5011
+2026-12-12,Val d'Isere,Giant Slalom,17,Parand Loevan,M,14,14,,6190793,12
+2026-12-12,Beaver Creek,Downhill,18,Miradoli Romane,W,13,13,,197497,5011
+2026-12-12,Val d'Isere,Giant Slalom,18,Schmid Alexander,M,13,13,,202597,12
+2026-12-12,Beaver Creek,Downhill,19,Ortlieb Nina,W,12,12,,56328,5011
+2026-12-12,Val d'Isere,Giant Slalom,19,Stockinger Jonas,M,12,12,,202909,12
+2026-12-12,Beaver Creek,Downhill,20,Delago Nadia,W,11,11,,299630,5011
+2026-12-12,Val d'Isere,Giant Slalom,20,Favrot Thibaut,M,11,11,,194935,12
+2026-12-12,Beaver Creek,Downhill,21,Ming-Nufer Priska,W,10,10,,516219,5011
+2026-12-12,Val d'Isere,Giant Slalom,21,Zubcic Filip,M,10,10,,380335,12
+2026-12-12,Beaver Creek,Downhill,22,Spielberger Carmen,W,9,9,,56610,5011
+2026-12-12,Val d'Isere,Giant Slalom,22,Tumler Thomas,M,9,9,,511638,12
+2026-12-12,Beaver Creek,Downhill,23,Grob Stefanie,W,8,8,,516753,5011
+2026-12-12,Val d'Isere,Giant Slalom,23,Aerni Luca,M,8,8,,511983,12
+2026-12-12,Beaver Creek,Downhill,24,Zenere Asja,W,7,7,,299363,5011
+2026-12-12,Val d'Isere,Giant Slalom,24,Kristoffersen Henrik,M,7,7,Simon,422304,12
+2026-12-12,Beaver Creek,Downhill,25,Suter Jasmina,W,6,6,,516394,5011
+2026-12-12,Val d'Isere,Giant Slalom,25,Carrick-Smith Freddy,M,6,6,,221675,12
+2026-12-12,Beaver Creek,Downhill,26,Flury Jasmine,W,5,5,,516248,5011
+2026-12-12,Val d'Isere,Giant Slalom,26,Kranjec Zan,M,5,5,,561244,12
+2026-12-12,Beaver Creek,Downhill,27,Curtoni Elena,W,4,4,,297910,5011
+2026-12-12,Val d'Isere,Giant Slalom,27,Talacci Simon,M,4,4,,6293857,12
+2026-12-12,Beaver Creek,Downhill,28,Schilcher Anna,W,3,3,,56507,5011
+2026-12-12,Val d'Isere,Giant Slalom,28,Sarchett Ryder,M,3,3,,6533248,12
+2026-12-12,Beaver Creek,Downhill,29,Fest Nadine,W,2,2,,56417,5011
+2026-12-12,Val d'Isere,Giant Slalom,29,Elezi Cannaferina Alban,M,2,2,,6191334,12
+2026-12-12,Beaver Creek,Downhill,30,Runggaldier Teresa,W,1,1,,6295152,5011
+2026-12-11,Beaver Creek,Downhill,1,Huetter Cornelia,W,55,100,Simon,56128,5010
+2026-12-11,Beaver Creek,Downhill,2,Mollin Allison,W,48,80,,6537228,5010
+2026-12-11,Beaver Creek,Downhill,3,Ledecka Ester,W,43,60,Lea,155763,5010
+2026-12-11,Beaver Creek,Downhill,4,Goggia Sofia,W,38,50,Pasi,298323,5010
+2026-12-11,Beaver Creek,Downhill,5,Haaser Ricarda,W,35,45,,56174,5010
+2026-12-11,Beaver Creek,Downhill,6,Pirovano Laura,W,32,40,Lena,299624,5010
+2026-12-11,Beaver Creek,Downhill,7,Wiles Jacqueline,W,29,36,,539536,5010
+2026-12-11,Beaver Creek,Downhill,8,Bassino Marta,W,26,32,Simon,299276,5010
+2026-12-11,Beaver Creek,Downhill,8,Wright Isabella,W,26,32,,6535791,5010
+2026-12-11,Beaver Creek,Downhill,10,Weidle-Winkelmann Kira,W,22,26,Sarah,206668,5010
+2026-12-11,Beaver Creek,Downhill,10,Raedler Ariane,W,22,26,Melissa,56256,5010
+2026-12-11,Beaver Creek,Downhill,12,Ortlieb Nina,W,19,22,,56328,5010
+2026-12-11,Beaver Creek,Downhill,13,Suter Corinne,W,18,20,Sarah,516319,5010
+2026-12-11,Beaver Creek,Downhill,14,Macuga Lauren,W,17,18,,6536821,5010
+2026-12-11,Beaver Creek,Downhill,15,Miradoli Romane,W,16,16,Melissa,197497,5010
+2026-12-11,Beaver Creek,Downhill,16,Curtoni Elena,W,15,15,,297910,5010
+2026-12-11,Beaver Creek,Downhill,17,Aicher Emma,W,14,14,Maurus,507168,5010
+2026-12-11,Beaver Creek,Downhill,18,Robinson Alice,W,13,13,Melissa,415232,5010
+2026-12-11,Beaver Creek,Downhill,19,Runggaldier Teresa,W,12,12,,6295152,5010
+2026-12-11,Beaver Creek,Downhill,20,Lie Kajsa Vickhoff,W,11,11,Lea,426257,5010
+2026-12-11,Beaver Creek,Downhill,20,Delago Nicol,W,11,11,,299466,5010
+2026-12-11,Beaver Creek,Downhill,22,Flury Jasmine,W,9,9,,516248,5010
+2026-12-11,Beaver Creek,Downhill,22,Johnson Breezy,W,9,9,Maurus,6535455,5010
+2026-12-11,Beaver Creek,Downhill,24,Grob Stefanie,W,7,7,,516753,5010
+2026-12-11,Beaver Creek,Downhill,25,Monsen Marte,W,6,6,,426324,5010
+2026-12-11,Beaver Creek,Downhill,26,Ming-Nufer Priska,W,5,5,,516219,5010
+2026-12-11,Beaver Creek,Downhill,26,Fest Nadine,W,5,5,,56417,5010
+2026-12-11,Beaver Creek,Downhill,28,Suter Jasmina,W,3,3,,516394,5010
+2026-12-11,Beaver Creek,Downhill,29,Durrer Delia,W,2,2,,516705,5010
+2026-12-11,Beaver Creek,Downhill,30,Grill Lisa,W,1,1,,56509,5010
+2026-12-11,Beaver Creek,Downhill,30,Delago Nadia,W,1,1,,299630,5010
+2026-12-11,Beaver Creek,Downhill,30,Schmitt Janine,W,1,1,,516611,5010
+2026-12-06,Beaver Creek,Giant Slalom,1,Odermatt Marco,M,55,100,Lena,512269,11
+2026-12-06,Beaver Creek,Giant Slalom,2,Braathen Lucas Pinheiro,M,48,80,Lea,422729,11
+2026-12-06,Beaver Creek,Giant Slalom,3,Meillard Loic,M,43,60,Sarah,512182,11
+2026-12-06,Beaver Creek,Giant Slalom,4,Haaser Raphael,M,38,50,Pasi,54445,11
+2026-12-06,Beaver Creek,Giant Slalom,5,Favrot Thibaut,M,35,45,,194935,11
+2026-12-06,Beaver Creek,Giant Slalom,6,Grammel Anton,M,32,40,,202883,11
+2026-12-06,Beaver Creek,Giant Slalom,7,Schwarz Marco,M,29,36,Lena,54320,11
+2026-12-06,Beaver Creek,Giant Slalom,7,Brennsteiner Stefan,M,29,36,Lea,54027,11
+2026-12-06,Beaver Creek,Giant Slalom,9,Mcgrath Atle Lie,M,24,29,Melissa,422732,11
+2026-12-06,Beaver Creek,Giant Slalom,9,Kristoffersen Henrik,M,24,29,Simon,422304,11
+2026-12-06,Beaver Creek,Giant Slalom,11,Tumler Thomas,M,20,24,,511638,11
+2026-12-06,Beaver Creek,Giant Slalom,12,Gratz Fabian,M,19,22,,202829,11
+2026-12-06,Beaver Creek,Giant Slalom,13,Anguenot Leo,M,18,20,,6190628,11
+2026-12-06,Beaver Creek,Giant Slalom,14,Sturm Joshua,M,17,18,Pasi,54630,11
+2026-12-06,Beaver Creek,Giant Slalom,15,Radamus River,M,16,16,Sarah,6532084,11
+2026-12-06,Beaver Creek,Giant Slalom,16,Feurstein Lukas,M,15,15,,54628,11
+2026-12-06,Beaver Creek,Giant Slalom,17,Vinatzer Alex,M,14,14,Maurus,6293171,11
+2026-12-06,Beaver Creek,Giant Slalom,18,Palamaras Nickco,M,13,13,,6533474,11
+2026-12-06,Beaver Creek,Giant Slalom,19,Zubcic Filip,M,12,12,,380335,11
+2026-12-06,Beaver Creek,Giant Slalom,20,Aerni Luca,M,11,11,,511983,11
+2026-12-06,Beaver Creek,Giant Slalom,21,Schmid Alexander,M,10,10,,202597,11
+2026-12-06,Beaver Creek,Giant Slalom,22,Stockinger Jonas,M,9,9,,202909,11
+2026-12-06,Beaver Creek,Giant Slalom,23,Hansson William,M,8,8,,502433,11
+2026-12-06,Beaver Creek,Giant Slalom,24,Kranjec Zan,M,7,7,,561244,11
+2026-12-06,Beaver Creek,Giant Slalom,25,Janutin Fadri,M,6,6,,512424,11
+2026-12-06,Beaver Creek,Giant Slalom,26,Orecchioni Diego,M,5,5,,6190876,11
+2026-12-06,Beaver Creek,Giant Slalom,27,Franzoni Giovanni,M,4,4,Maurus,6293831,11
+2026-12-05,Beaver Creek,Super G,1,Haaser Raphael,M,55,100,Pasi,54445,10
+2026-12-05,Beaver Creek,Super G,2,Odermatt Marco,M,48,80,Lena,512269,10
+2026-12-05,Beaver Creek,Super G,3,Kriechmayr Vincent,M,43,60,Melissa,53980,10
+2026-12-05,Beaver Creek,Super G,4,Schwarz Marco,M,38,50,Lena,54320,10
+2026-12-05,Beaver Creek,Super G,5,Von Allmen Franjo,M,35,45,Pasi,512471,10
+2026-12-05,Beaver Creek,Super G,6,Cochran-Siegle Ryan,M,32,40,,6530319,10
+2026-12-05,Beaver Creek,Super G,7,Moeller Fredrik,M,29,36,,422707,10
+2026-12-05,Beaver Creek,Super G,8,Sarrazin Cyprien,M,26,32,,194873,10
+2026-12-05,Beaver Creek,Super G,9,Rogentin Stefan,M,24,29,Melissa,512038,10
+2026-12-05,Beaver Creek,Super G,10,Bosca Guglielmo,M,22,26,,6290845,10
+2026-12-05,Beaver Creek,Super G,11,Sejersted Adrian Smiseth,M,20,24,Lena,422310,10
+2026-12-05,Beaver Creek,Super G,12,Monney Alexis,M,19,22,Sarah,512408,10
+2026-12-05,Beaver Creek,Super G,13,Casse Mattia,M,18,20,Lea,990081,10
+2026-12-05,Beaver Creek,Super G,14,Negomir Kyle,M,17,18,,6532123,10
+2026-12-05,Beaver Creek,Super G,15,Franzoni Giovanni,M,16,16,Maurus,6293831,10
+2026-12-05,Beaver Creek,Super G,16,Allegre Nils,M,15,15,Simon,194858,10
+2026-12-05,Beaver Creek,Super G,17,Zabystran Jan,M,14,14,,151238,10
+2026-12-05,Beaver Creek,Super G,18,Crawford James,M,13,13,,104531,10
+2026-12-05,Beaver Creek,Super G,19,Bailet Matthieu,M,12,12,,6190176,10
+2026-12-05,Beaver Creek,Super G,20,Feurstein Lukas,M,11,11,,54628,10
+2026-12-05,Beaver Creek,Super G,21,Jocher Simon,M,10,10,,202762,10
+2026-12-05,Beaver Creek,Super G,22,Babinsky Stefan,M,9,9,,54371,10
+2026-12-05,Beaver Creek,Super G,23,Paris Dominik,M,8,8,Simon,291459,10
+2026-12-05,Beaver Creek,Super G,24,Hemetsberger Daniel,M,7,7,,53975,10
+2026-12-05,Beaver Creek,Super G,25,Arvidsson Erik,M,6,6,,6531444,10
+2026-12-05,Beaver Creek,Super G,26,Lessard Raphael,M,5,5,,6100011,10
+2026-12-05,Beaver Creek,Super G,27,Read Jeffrey,M,4,4,,104468,10
+2026-12-05,Beaver Creek,Super G,28,Giezendanner Blaise,M,3,3,,194298,10
+2026-12-05,Beaver Creek,Super G,29,Traninger Manuel,M,2,2,,54481,10
+2026-12-05,Beaver Creek,Super G,30,Alphand Nils,M,1,1,,6190179,10
+2026-12-04,Beaver Creek,Downhill,1,Odermatt Marco,M,55,100,Lena,512269,9
+2026-12-04,Beaver Creek,Downhill,2,Schwarz Marco,M,48,80,Lena,54320,9
+2026-12-04,Beaver Creek,Downhill,3,Rogentin Stefan,M,43,60,Melissa,512038,9
+2026-12-04,Beaver Creek,Downhill,4,Franzoni Giovanni,M,38,50,Maurus,6293831,9
+2026-12-04,Beaver Creek,Downhill,5,Allegre Nils,M,35,45,Simon,194858,9
+2026-12-04,Beaver Creek,Downhill,6,Haaser Raphael,M,32,40,Pasi,54445,9
+2026-12-04,Beaver Creek,Downhill,7,Alexander Cameron,M,29,36,,104537,9
+2026-12-04,Beaver Creek,Downhill,8,Kriechmayr Vincent,M,26,32,Melissa,53980,9
+2026-12-04,Beaver Creek,Downhill,9,Giezendanner Blaise,M,24,29,,194298,9
+2026-12-04,Beaver Creek,Downhill,10,Cochran-Siegle Ryan,M,22,26,,6530319,9
+2026-12-04,Beaver Creek,Downhill,11,Hrobat Miha,M,20,24,,561310,9
+2026-12-04,Beaver Creek,Downhill,12,Monney Alexis,M,19,22,Sarah,512408,9
+2026-12-04,Beaver Creek,Downhill,13,Von Allmen Franjo,M,18,20,Pasi,512471,9
+2026-12-04,Beaver Creek,Downhill,14,Zabystran Jan,M,17,18,,151238,9
+2026-12-04,Beaver Creek,Downhill,15,Moeller Fredrik,M,16,16,,422707,9
+2026-12-04,Beaver Creek,Downhill,16,Roesti Lars,M,15,15,,512281,9
+2026-12-04,Beaver Creek,Downhill,17,Haechler Lenz,M,14,14,,512588,9
+2026-12-04,Beaver Creek,Downhill,18,Paris Dominik,M,13,13,Simon,291459,9
+2026-12-04,Beaver Creek,Downhill,19,Sejersted Adrian Smiseth,M,12,12,Lena,422310,9
+2026-12-04,Beaver Creek,Downhill,20,Seger Brodie,M,11,11,,104272,9
+2026-12-04,Beaver Creek,Downhill,21,Schieder Florian,M,10,10,Maurus,6291625,9
+2026-12-04,Beaver Creek,Downhill,22,Arvidsson Erik,M,9,9,,6531444,9
+2026-12-04,Beaver Creek,Downhill,23,Vogt Luis,M,8,8,,203096,9
+2026-12-04,Beaver Creek,Downhill,24,Babinsky Stefan,M,7,7,,54371,9
+2026-12-04,Beaver Creek,Downhill,25,Casse Mattia,M,6,6,Lea,990081,9
+2026-12-04,Beaver Creek,Downhill,26,Jocher Simon,M,5,5,,202762,9
+2026-12-04,Beaver Creek,Downhill,27,Elezi Cannaferina Alban,M,4,4,,6191334,9
+2026-12-04,Beaver Creek,Downhill,27,Manser Sandro,M,4,4,,512694,9
+2026-12-04,Beaver Creek,Downhill,29,Crawford James,M,2,2,,104531,9
+2026-12-04,Beaver Creek,Downhill,30,Wieser Vincent,M,1,1,,54733,9
+2026-11-29,Killington,Slalom,1,Rast Camille,W,55,100,Simon,516562,5005
+2026-11-29,"Copper Mountain, CO",Giant Slalom,1,Braathen Lucas Pinheiro,M,55,100,Lea,422729,5
+2026-11-29,Killington,Slalom,2,Colturi Lara,W,48,80,Lea,805009,5005
+2026-11-29,"Copper Mountain, CO",Giant Slalom,2,Brennsteiner Stefan,M,48,80,Lea,54027,5
+2026-11-29,Killington,Slalom,3,Shiffrin Mikaela,W,43,60,Pasi,6535237,5005
+2026-11-29,"Copper Mountain, CO",Giant Slalom,3,Grammel Anton,M,43,60,,202883,5
+2026-11-29,Killington,Slalom,4,Truppe Katharina,W,38,50,Lea,56315,5005
+2026-11-29,"Copper Mountain, CO",Giant Slalom,4,Sturm Joshua,M,38,50,Pasi,54630,5
+2026-11-29,Killington,Slalom,5,Aronsson Elfman Hanna,W,35,45,,507109,5005
+2026-11-29,Killington,Slalom,5,Hector Sara,W,35,45,Maurus,506399,5005
+2026-11-29,"Copper Mountain, CO",Giant Slalom,5,Elezi Cannaferina Alban,M,35,45,,6191334,5
+2026-11-29,"Copper Mountain, CO",Giant Slalom,6,Vitale Flavio,M,32,40,,6191539,5
+2026-11-29,Killington,Slalom,7,Aicher Emma,W,29,36,Maurus,507168,5005
+2026-11-29,"Copper Mountain, CO",Giant Slalom,7,Schwarz Marco,M,29,36,Lena,54320,5
+2026-11-29,Killington,Slalom,8,Swenn Larsson Anna,W,26,32,Sarah,506146,5005
+2026-11-29,"Copper Mountain, CO",Giant Slalom,8,Odermatt Marco,M,26,32,Lena,512269,5
+2026-11-29,Killington,Slalom,9,Hurt A J,W,24,29,,6536392,5005
+2026-11-29,"Copper Mountain, CO",Giant Slalom,9,Schmid Alexander,M,24,29,,202597,5
+2026-11-29,"Copper Mountain, CO",Giant Slalom,9,Kranjec Zan,M,24,29,,561244,5
+2026-11-29,Killington,Slalom,10,Lamure Marie,W,22,26,,198176,5005
+2026-11-29,Killington,Slalom,11,Moltzan Paula,W,20,24,Sarah,539909,5005
+2026-11-29,"Copper Mountain, CO",Giant Slalom,11,Hansson William,M,20,24,,502433,5
+2026-11-29,Killington,Slalom,12,Chevrier Marion,W,19,22,,198164,5005
+2026-11-29,"Copper Mountain, CO",Giant Slalom,12,Aerni Luca,M,19,22,,511983,5
+2026-11-29,Killington,Slalom,13,Della Mea Lara,W,18,20,Pasi,6295075,5005
+2026-11-29,"Copper Mountain, CO",Giant Slalom,13,Gratz Fabian,M,18,20,,202829,5
+2026-11-29,Killington,Slalom,14,Dvornik Neja,W,17,18,,565491,5005
+2026-11-29,"Copper Mountain, CO",Giant Slalom,14,Orecchioni Diego,M,17,18,,6190876,5
+2026-11-29,Killington,Slalom,15,Christen Eliane,W,16,16,,516553,5005
+2026-11-29,"Copper Mountain, CO",Giant Slalom,15,Vinatzer Alex,M,16,16,Maurus,6293171,5
+2026-11-29,Killington,Slalom,16,Oehlund Cornelia,W,15,15,,507325,5005
+2026-11-29,"Copper Mountain, CO",Giant Slalom,16,Radamus River,M,15,15,Sarah,6532084,5
+2026-11-29,Killington,Slalom,17,Ljutic Zrinka,W,14,14,Lena,385116,5005
+2026-11-29,"Copper Mountain, CO",Giant Slalom,17,Tumler Thomas,M,14,14,,511638,5
+2026-11-29,Killington,Slalom,18,Hoepli Aline,W,13,13,,516619,5005
+2026-11-29,"Copper Mountain, CO",Giant Slalom,18,Kristoffersen Henrik,M,13,13,Simon,422304,5
+2026-11-29,Killington,Slalom,19,Hoerhager Lisa,W,12,12,,56550,5005
+2026-11-29,"Copper Mountain, CO",Giant Slalom,19,Solberg Eirik Hystad,M,12,12,Pasi,422803,5
+2026-11-29,Killington,Slalom,20,Smart Amelia,W,11,11,,107747,5005
+2026-11-29,"Copper Mountain, CO",Giant Slalom,20,Haaser Raphael,M,11,11,Pasi,54445,5
+2026-11-29,Killington,Slalom,21,Rossetti Marta,W,10,10,,6295165,5005
+2026-11-29,"Copper Mountain, CO",Giant Slalom,21,Haugan Timon,M,10,10,Lea,422507,5
+2026-11-29,Killington,Slalom,22,Germane Dzenifera,W,9,9,,555072,5005
+2026-11-29,"Copper Mountain, CO",Giant Slalom,22,Meillard Loic,M,9,9,Sarah,512182,5
+2026-11-29,Killington,Slalom,23,Hensien Katie,W,8,8,,6536171,5005
+2026-11-29,"Copper Mountain, CO",Giant Slalom,23,Stockinger Jonas,M,8,8,,202909,5
+2026-11-29,Killington,Slalom,24,Gritsch Franziska,W,7,7,,56392,5005
+2026-11-29,"Copper Mountain, CO",Giant Slalom,24,Verdu Joan,M,7,7,,20398,5
+2026-11-29,Killington,Slalom,25,Falch Natalie,W,6,6,,56664,5005
+2026-11-29,"Copper Mountain, CO",Giant Slalom,25,Zubcic Filip,M,6,6,Maurus,380335,5
+2026-11-29,Killington,Slalom,26,Duerr Lena,W,5,5,Lena,206355,5005
+2026-11-29,"Copper Mountain, CO",Giant Slalom,26,Della Vite Filippo,M,5,5,,6293775,5
+2026-11-29,Killington,Slalom,27,Pazzaglia Alice,W,4,4,,6295835,5005
+2026-11-29,"Copper Mountain, CO",Giant Slalom,27,Parand Loevan,M,4,4,,6190793,5
+2026-11-29,"Copper Mountain, CO",Giant Slalom,28,Franzoni Giovanni,M,3,3,Maurus,6293831,5
+2026-11-28,Killington,Giant Slalom,1,Robinson Alice,W,55,100,Melissa,415232,5004
+2026-11-28,Killington,Giant Slalom,2,Shiffrin Mikaela,W,48,80,Pasi,6535237,5004
+2026-11-28,Killington,Giant Slalom,3,Moltzan Paula,W,43,60,Sarah,539909,5004
+2026-11-28,Killington,Giant Slalom,4,Ljutic Zrinka,W,38,50,Lena,385116,5004
+2026-11-28,Killington,Giant Slalom,5,Rast Camille,W,35,45,Simon,516562,5004
+2026-11-28,Killington,Giant Slalom,6,Fritz Jana,W,32,40,,207023,5004
+2026-11-28,Killington,Giant Slalom,7,Hector Sara,W,29,36,Maurus,506399,5004
+2026-11-28,Killington,Giant Slalom,8,Mathiou Sophie,W,26,32,,6295752,5004
+2026-11-28,Killington,Giant Slalom,9,Stjernesund Thea Louise,W,24,29,Lena,426193,5004
+2026-11-28,Killington,Giant Slalom,10,Colturi Lara,W,22,26,Lea,805009,5004
+2026-11-28,Killington,Giant Slalom,11,Della Mea Lara,W,20,24,Pasi,6295075,5004
+2026-11-28,Killington,Giant Slalom,12,Gasienica-Daniel Maryna,W,19,22,,435334,5004
+2026-11-28,Killington,Giant Slalom,13,Holtmann Mina Fuerst,W,18,20,,426100,5004
+2026-11-28,Killington,Giant Slalom,14,O'Brien Nina,W,17,18,Maurus,6535773,5004
+2026-11-28,Killington,Giant Slalom,15,Allenbach Dania,W,16,16,,516895,5004
+2026-11-28,Killington,Giant Slalom,16,Bassino Marta,W,15,15,Simon,299276,5004
+2026-11-28,Killington,Giant Slalom,17,Zenere Asja,W,14,14,,299363,5004
+2026-11-28,Killington,Giant Slalom,18,Gritsch Franziska,W,13,13,,56392,5004
+2026-11-28,Killington,Giant Slalom,19,Aicher Emma,W,12,12,Maurus,507168,5004
+2026-11-28,Killington,Giant Slalom,20,Dvornik Neja,W,11,11,,565491,5004
+2026-11-28,Killington,Giant Slalom,21,Richardson Britt,W,10,10,,108461,5004
+2026-11-28,Killington,Giant Slalom,22,Goggia Sofia,W,9,9,Pasi,298323,5004
+2026-11-28,Killington,Giant Slalom,23,Hurt A J,W,8,8,,6536392,5004
+2026-11-28,Killington,Giant Slalom,24,Brunner Stephanie,W,7,7,,56217,5004
+2026-11-28,Killington,Giant Slalom,25,Holdener Wendy,W,6,6,Simon,516280,5004
+2026-11-28,Killington,Giant Slalom,26,Kasper Vanessa,W,5,5,,516407,5004
+2026-11-28,Killington,Giant Slalom,27,Duerr Lena,W,4,4,Lena,206355,5004
+2026-11-28,Killington,Giant Slalom,28,Baruzzi Farriol Francesca,W,3,3,,35222,5004
+2026-11-22,Gurgl,Slalom,1,Haugan Timon,M,55,100,Lea,422507,3
+2026-11-22,Gurgl,Slalom,2,Solberg Eirik Hystad,M,48,80,Pasi,422803,3
+2026-11-22,Gurgl,Slalom,3,Nef Tanguy,M,43,60,Melissa,512203,3
+2026-11-22,Gurgl,Slalom,4,Marchant Armand,M,38,50,,60253,3
+2026-11-22,Gurgl,Slalom,5,Matt Michael,M,35,45,,54170,3
+2026-11-22,Gurgl,Slalom,6,Kolega Samuel,M,32,40,,380377,3
+2026-11-22,Gurgl,Slalom,6,Ax Swartz Fabian,M,32,40,,502617,3
+2026-11-22,Gurgl,Slalom,8,Taylor Laurie,M,26,32,,221236,3
+2026-11-22,Gurgl,Slalom,9,Seymour Jett,M,24,29,,6532163,3
+2026-11-22,Gurgl,Slalom,10,Amiez Steven,M,22,26,,6190558,3
+2026-11-22,Gurgl,Slalom,11,Noel Clement,M,20,24,Lena,6190403,3
+2026-11-22,Gurgl,Slalom,12,Sturm Joshua,M,19,22,,54630,3
+2026-11-22,Gurgl,Slalom,12,Rassat Paco,M,19,22,Sarah,6190543,3
+2026-11-22,Gurgl,Slalom,14,Grahl-Madsen Hans,M,17,18,,422873,3
+2026-11-22,Gurgl,Slalom,15,Aulnette Auguste,M,16,16,,6191203,3
+2026-11-22,Gurgl,Slalom,16,Yule Daniel,M,15,15,,511996,3
+2026-11-22,Gurgl,Slalom,17,Azzolin Antoine,M,14,14,,6191340,3
+2026-11-22,Gurgl,Slalom,18,Strasser Linus,M,13,13,,202451,3
+2026-11-22,Gurgl,Slalom,19,Gstrein Fabio,M,12,12,,54444,3
+2026-11-22,Gurgl,Slalom,20,Meillard Loic,M,11,11,Sarah,512182,3
+2026-11-22,Gurgl,Slalom,21,Maes Sam,M,10,10,Pasi,60261,3
+2026-11-22,Gurgl,Slalom,22,Ritchie Benjamin,M,9,9,,6532592,3
+2026-11-22,Gurgl,Slalom,23,Raschner Dominik,M,8,8,,54252,3
+2026-11-22,Gurgl,Slalom,24,Kastlunger Tobias,M,7,7,,6293252,3
+2026-11-22,Gurgl,Slalom,25,Pertl Adrian,M,6,6,,54348,3
+2026-11-21,Gurgl,Slalom,1,Colturi Lara,W,55,100,Lea,805009,5003
+2026-11-21,Gurgl,Slalom,2,Hector Sara,W,48,80,Maurus,506399,5003
+2026-11-21,Gurgl,Slalom,3,Swenn Larsson Anna,W,43,60,Sarah,506146,5003
+2026-11-21,Gurgl,Slalom,4,Hurt A J,W,38,50,,6536392,5003
+2026-11-21,Gurgl,Slalom,5,Aronsson Elfman Hanna,W,35,45,,507109,5003
+2026-11-21,Gurgl,Slalom,5,Rast Camille,W,35,45,Simon,516562,5003
+2026-11-21,Gurgl,Slalom,7,Ljutic Zrinka,W,29,36,Lena,385116,5003
+2026-11-21,Gurgl,Slalom,8,Aicher Emma,W,26,32,Maurus,507168,5003
+2026-11-21,Gurgl,Slalom,9,Della Mea Lara,W,24,29,Pasi,6295075,5003
+2026-11-21,Gurgl,Slalom,10,Germane Dzenifera,W,22,26,,555072,5003
+2026-11-21,Gurgl,Slalom,11,Chevrier Marion,W,20,24,,198164,5003
+2026-11-21,Gurgl,Slalom,12,Duerr Lena,W,19,22,Lena,206355,5003
+2026-11-21,Gurgl,Slalom,13,Moltzan Paula,W,18,20,Sarah,539909,5003
+2026-11-21,Gurgl,Slalom,14,Mcfarlane Caitlin,W,17,18,,198253,5003
+2026-11-21,Gurgl,Slalom,15,Egloff Selina,W,16,16,,516631,5003
+2026-11-21,Gurgl,Slalom,16,Hensien Katie,W,15,15,,6536171,5003
+2026-11-21,Gurgl,Slalom,17,Christen Eliane,W,14,14,,516553,5003
+2026-11-21,Gurgl,Slalom,18,Dvornik Neja,W,13,13,,565491,5003
+2026-11-21,Gurgl,Slalom,19,Hoepli Aline,W,12,12,,516619,5003
+2026-11-21,Gurgl,Slalom,20,Dubovska Martina,W,11,11,,155728,5003
+2026-11-21,Gurgl,Slalom,21,Oehlund Cornelia,W,10,10,,507325,5003
+2026-11-21,Gurgl,Slalom,22,Lingg Charlotte,W,9,9,,516560,5003
+2026-11-21,Gurgl,Slalom,23,Moritz Liv,W,8,8,,6537254,5003
+2026-11-21,Gurgl,Slalom,24,Lamure Marie,W,7,7,,198176,5003
+2026-11-15,Levi,Slalom,1,Braathen Lucas Pinheiro,M,55,100,Lea,422729,2
+2026-11-15,Levi,Slalom,2,Noel Clement,M,48,80,Lena,6190403,2
+2026-11-15,Levi,Slalom,3,Meillard Loic,M,43,60,Sarah,512182,2
+2026-11-15,Levi,Slalom,4,Ax Swartz Fabian,M,38,50,,502617,2
+2026-11-15,Levi,Slalom,5,Vinatzer Alex,M,35,45,Maurus,6293171,2
+2026-11-15,Levi,Slalom,6,Rassat Paco,M,32,40,Sarah,6190543,2
+2026-11-15,Levi,Slalom,7,Mcgrath Atle Lie,M,29,36,Melissa,422732,2
+2026-11-15,Levi,Slalom,8,Hallberg Eduard,M,26,32,Simon,180919,2
+2026-11-15,Levi,Slalom,9,Kolega Samuel,M,24,29,,380377,2
+2026-11-15,Levi,Slalom,10,Popov Albert,M,22,26,,92720,2
+2026-11-15,Levi,Slalom,11,Sandvik Oscar Andreas,M,20,24,,422899,2
+2026-11-15,Levi,Slalom,12,Nef Tanguy,M,19,22,Melissa,512203,2
+2026-11-15,Levi,Slalom,13,Strasser Linus,M,18,20,,202451,2
+2026-11-15,Levi,Slalom,14,Aihara Shiro,M,17,18,,6301077,2
+2026-11-15,Levi,Slalom,15,Major Billy,M,16,16,,221223,2
+2026-11-15,Levi,Slalom,16,Yule Daniel,M,15,15,,511996,2
+2026-11-15,Levi,Slalom,17,Wissting Gustav,M,14,14,,502691,2
+2026-11-15,Levi,Slalom,18,Haugan Timon,M,13,13,Lea,422507,2
+2026-11-15,Levi,Slalom,19,Kristoffersen Henrik,M,12,12,Simon,422304,2
+2026-11-15,Levi,Slalom,20,Aulnette Auguste,M,11,11,,6191203,2
+2026-11-15,Levi,Slalom,21,Wallace Liam,M,10,10,,104697,2
+2026-11-15,Levi,Slalom,22,Strolz Johannes,M,9,9,,54093,2
+2026-11-14,Levi,Slalom,1,Aicher Emma,W,55,100,Maurus,507168,5002
+2026-11-14,Levi,Slalom,2,Colturi Lara,W,48,80,Lea,805009,5002
+2026-11-14,Levi,Slalom,3,Truppe Katharina,W,43,60,Lea,56315,5002
+2026-11-14,Levi,Slalom,4,Ljutic Zrinka,W,38,50,Lena,385116,5002
+2026-11-14,Levi,Slalom,5,Swenn Larsson Anna,W,35,45,Sarah,506146,5002
+2026-11-14,Levi,Slalom,6,Chevrier Marion,W,32,40,,198164,5002
+2026-11-14,Levi,Slalom,7,Lamure Marie,W,29,36,,198176,5002
+2026-11-14,Levi,Slalom,8,Hoffman Madison,W,26,32,,45423,5002
+2026-11-14,Levi,Slalom,9,Huber Katharina,W,24,29,,56253,5002
+2026-11-14,Levi,Slalom,10,Holdener Wendy,W,22,26,Simon,516280,5002
+2026-11-14,Levi,Slalom,11,Rast Camille,W,20,24,Simon,516562,5002
+2026-11-14,Levi,Slalom,12,Germane Dzenifera,W,19,22,,555072,5002
+2026-11-14,Levi,Slalom,13,Hector Sara,W,18,20,Maurus,506399,5002
+2026-11-14,Levi,Slalom,14,Hoepli Aline,W,17,18,,516619,5002
+2026-11-14,Levi,Slalom,15,Hurt A J,W,16,16,,6536392,5002
+2026-11-14,Levi,Slalom,16,Vlhova Petra,W,15,15,Pasi,705423,5002
+2026-11-14,Levi,Slalom,17,Dvornik Neja,W,14,14,,565491,5002
+2026-11-14,Levi,Slalom,18,Duerr Lena,W,13,13,Lena,206355,5002
+2026-11-14,Levi,Slalom,19,Sola Beatrice,W,12,12,,6296075,5002
+2026-11-14,Levi,Slalom,20,Della Mea Lara,W,11,11,Pasi,6295075,5002
+2026-11-14,Levi,Slalom,21,Lingg Charlotte,W,10,10,,516560,5002
+2026-11-14,Levi,Slalom,22,St-Germain Laurence,W,9,9,,107427,5002
+2026-11-14,Levi,Slalom,23,Rings-Wanner Valentina,W,8,8,,56698,5002
+2026-11-14,Levi,Slalom,24,Peterlini Martina,W,7,7,,299699,5002
+2026-11-14,Levi,Slalom,25,Gritsch Franziska,W,6,6,,56392,5002
+2026-11-14,Levi,Slalom,26,Mcfarlane Caitlin,W,5,5,,198253,5002
+2026-11-14,Levi,Slalom,27,Aronsson Elfman Hanna,W,4,4,,507109,5002
+2026-10-25,Soelden,Giant Slalom,1,Braathen Lucas Pinheiro,M,55,100,Lea,422729,1
+2026-10-25,Soelden,Giant Slalom,2,Meillard Loic,M,48,80,Sarah,512182,1
+2026-10-25,Soelden,Giant Slalom,3,Odermatt Marco,M,43,60,Lena,512269,1
+2026-10-25,Soelden,Giant Slalom,4,Radamus River,M,38,50,Sarah,6532084,1
+2026-10-25,Soelden,Giant Slalom,5,Haaser Raphael,M,35,45,Pasi,54445,1
+2026-10-25,Soelden,Giant Slalom,6,Gratz Fabian,M,32,40,,202829,1
+2026-10-25,Soelden,Giant Slalom,7,Vinatzer Alex,M,29,36,Maurus,6293171,1
+2026-10-25,Soelden,Giant Slalom,8,Solberg Eirik Hystad,M,26,32,Pasi,422803,1
+2026-10-25,Soelden,Giant Slalom,9,Anguenot Leo,M,24,29,,6190628,1
+2026-10-25,Soelden,Giant Slalom,10,Feurstein Patrick,M,22,26,,54359,1
+2026-10-25,Soelden,Giant Slalom,11,Brennsteiner Stefan,M,20,24,Lea,54027,1
+2026-10-25,Soelden,Giant Slalom,12,Carrick-Smith Freddy,M,19,22,,221675,1
+2026-10-25,Soelden,Giant Slalom,13,Favrot Thibaut,M,18,20,,194935,1
+2026-10-25,Soelden,Giant Slalom,14,Bakkevig Rasmus,M,17,18,,422954,1
+2026-10-25,Soelden,Giant Slalom,15,Grammel Anton,M,16,16,,202883,1
+2026-10-25,Soelden,Giant Slalom,16,Hallberg Eduard,M,15,15,Simon,180919,1
+2026-10-25,Soelden,Giant Slalom,17,Sturm Joshua,M,14,14,,54630,1
+2026-10-25,Soelden,Giant Slalom,18,Kranjec Zan,M,13,13,,561244,1
+2026-10-25,Soelden,Giant Slalom,19,Zubcic Filip,M,12,12,Maurus,380335,1
+2026-10-25,Soelden,Giant Slalom,20,Maes Sam,M,11,11,Pasi,60261,1
+2026-10-25,Soelden,Giant Slalom,21,Schmid Alexander,M,10,10,,202597,1
+2026-10-25,Soelden,Giant Slalom,22,Kristoffersen Henrik,M,9,9,Simon,422304,1
+2026-10-25,Soelden,Giant Slalom,23,Tumler Thomas,M,8,8,,511638,1
+2026-10-25,Soelden,Giant Slalom,24,Elezi Cannaferina Alban,M,7,7,,6191334,1
+2026-10-25,Soelden,Giant Slalom,25,Haechler Lenz,M,6,6,,512588,1
+2026-10-25,Soelden,Giant Slalom,26,Grahl-Madsen Hans,M,5,5,,422873,1
+2026-10-24,Soelden,Giant Slalom,1,Moltzan Paula,W,55,100,Sarah,539909,5001
+2026-10-24,Soelden,Giant Slalom,2,Colturi Lara,W,48,80,Lea,805009,5001
+2026-10-24,Soelden,Giant Slalom,3,Aicher Emma,W,43,60,Maurus,507168,5001
+2026-10-24,Soelden,Giant Slalom,4,Hector Sara,W,38,50,Maurus,506399,5001
+2026-10-24,Soelden,Giant Slalom,5,Zenere Asja,W,35,45,,299363,5001
+2026-10-24,Soelden,Giant Slalom,6,Rast Camille,W,32,40,Simon,516562,5001
+2026-10-24,Soelden,Giant Slalom,7,Shiffrin Mikaela,W,29,36,Pasi,6535237,5001
+2026-10-24,Soelden,Giant Slalom,8,Robinson Alice,W,26,32,Melissa,415232,5001
+2026-10-24,Soelden,Giant Slalom,9,Gritsch Franziska,W,24,29,,56392,5001
+2026-10-24,Soelden,Giant Slalom,9,Gasienica-Daniel Maryna,W,24,29,,435334,5001
+2026-10-24,Soelden,Giant Slalom,11,Ljutic Zrinka,W,20,24,Lena,385116,5001
+2026-10-24,Soelden,Giant Slalom,12,Alphand Estelle,W,19,22,,197616,5001
+2026-10-24,Soelden,Giant Slalom,13,Hurt A J,W,18,20,,6536392,5001
+2026-10-24,Soelden,Giant Slalom,14,Bocock Elisabeth,W,17,18,,6537468,5001
+2026-10-24,Soelden,Giant Slalom,15,Loevblom Hilma,W,16,16,,507011,5001
+2026-10-24,Soelden,Giant Slalom,16,O'Brien Nina,W,15,15,Maurus,6535773,5001
+2026-10-24,Soelden,Giant Slalom,16,Holtmann Mina Fuerst,W,15,15,,426100,5001
+2026-10-24,Soelden,Giant Slalom,18,Della Mea Lara,W,13,13,Pasi,6295075,5001
+2026-10-24,Soelden,Giant Slalom,19,Aronsson Elfman Hanna,W,12,12,,507109,5001
+2026-10-24,Soelden,Giant Slalom,20,Holdener Wendy,W,11,11,Simon,516280,5001
+2026-10-24,Soelden,Giant Slalom,20,Stjernesund Thea Louise,W,11,11,Lena,426193,5001
+2026-10-24,Soelden,Giant Slalom,22,Duerr Lena,W,9,9,Lena,206355,5001
+2026-10-24,Soelden,Giant Slalom,23,Vlhova Petra,W,8,8,,705423,5001
+2026-10-24,Soelden,Giant Slalom,24,Wild Simone,W,7,7,,516268,5001
+2026-10-24,Soelden,Giant Slalom,25,Grob Stefanie,W,6,6,,516753,5001
+2026-10-24,Soelden,Giant Slalom,26,Weidle-Winkelmann Kira,W,5,5,Sarah,206668,5001
+2026-10-24,Soelden,Giant Slalom,27,Richardson Britt,W,4,4,,108461,5001
+2026-10-24,Soelden,Giant Slalom,28,Kasper Vanessa,W,3,3,,516407,5001
+2026-10-24,Soelden,Giant Slalom,29,Pazzaglia Alice,W,2,2,,6295835,5001
+2026-10-24,Soelden,Giant Slalom,30,Dvornik Neja,W,1,1,,565491,5001
